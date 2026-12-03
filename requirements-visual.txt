@@ -5,7 +5,7 @@
 #   - get_pixmap()/get_text() colgados al 100 % de CPU con PDF concretos (#5082, #5125)
 #   - apply_redactions() no eliminaba texto mostrado con el operador ' tras TL+Td
 #     (#5152, regresión de 1.28): afectaba directamente al expurgo nativo de Velo.
-PyMuPDF==2.1
+PyMuPDF==2.2
 # Pillow 13.0.0 corrige 4 avisos criticos y 23 altos (desbordamientos de heap
 # en TIFF/JPEG/FreeType, inyeccion de argumentos en Ghostscript). Exige
 # Python 3.11 o superior.
