@@ -5,8 +5,9 @@ python-docx==1.2.0
 # pypdf 7.0.0/7.0.1 incorporan correcciones de seguridad sin CVE asignado
 # (límites de tamaño de imagen más estrictos, offsets no crecientes en object
 # streams, límite de trabajo en formularios XFA, tamaño de búfer de imagen por
-# bytes reales por píxel). Velo solo usa PdfReader/extract_text (motor fallback).
-pypdf==7.1.1
+# bytes reales por píxel). 7.2.0 corrige CVE-2026-150312 (consumo de memoria con
+# tablas CMap manipuladas). Velo solo usa PdfReader/extract_text (motor fallback).
+pypdf==7.3.1
 
 # Dependencias transitivas con mínimos de seguridad. No se fijan a una versión
 # exacta para que pip resuelva la última corregida, pero nunca por debajo de:
