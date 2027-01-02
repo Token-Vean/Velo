@@ -7,7 +7,7 @@ python-docx==1.2.0
 # streams, límite de trabajo en formularios XFA, tamaño de búfer de imagen por
 # bytes reales por píxel). 7.2.0 corrige CVE-2026-150312 (consumo de memoria con
 # tablas CMap manipuladas). Velo solo usa PdfReader/extract_text (motor fallback).
-pypdf==7.3.1
+pypdf==7.4.2
 
 # Dependencias transitivas con mínimos de seguridad. No se fijan a una versión
 # exacta para que pip resuelva la última corregida, pero nunca por debajo de:
