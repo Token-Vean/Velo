@@ -10,8 +10,9 @@
 
 ### Auditoría de seguridad y privacidad (noviembre de 2026)
 
-- **Dependencias**: `pypdf` 6.21.4 → 7.1.0 (correcciones de seguridad de 7.0.0
-  y 7.0.1: límites de imagen, object streams, XFA, búferes de imagen).
+- **Dependencias**: `pypdf` 6.21.4 → 7.3.1 (CVE-2026-150312, consumo de memoria
+  con tablas CMap manipuladas, y correcciones de seguridad de 7.0.0 y 7.0.1:
+  límites de imagen, object streams, XFA, búferes de imagen).
   `PyMuPDF` 1.28.0 → 2.1 (MuPDF 1.28.6: CVE-2026-7233, desbordamiento de pila
   #5112, cuelgues de `get_pixmap`/`get_text` #5082 y #5125, y #5152:
   `apply_redactions()` dejaba texto mostrado con el operador `'`, regresión de
