@@ -1,14 +1,28 @@
+# Actualizaciones de versión: una vez al mes y agrupadas. Las de seguridad no esperan al
+# calendario, pero necesitan «Dependabot security updates» activado en los ajustes.
+# Tras cada PR de pip hay que regenerar los locks (véase CONTRIBUTING.md).
 version: 2
 
 updates:
   - package-ecosystem: "pip"
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
     open-pull-requests-limit: 5
+    groups:
+      python-minor-patch:
+        applies-to: version-updates
+        update-types: ["minor", "patch"]
+      python-seguridad:
+        applies-to: security-updates
+        patterns: ["*"]
 
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
     open-pull-requests-limit: 5
+    groups:
+      actions:
+        applies-to: version-updates
+        patterns: ["*"]

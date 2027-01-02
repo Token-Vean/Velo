@@ -75,4 +75,4 @@ Velo is designed for **strictly local and personal use** by a professional user 
 
 ## Reporting
 
-For sensitive security findings, do not publish exploit details in public issue threads before mitigation is prepared.
+Report security findings through a [private GitHub report](https://github.com/Token-Vean/Velo/security/advisories/new), visible only to you and the maintainer. Do not attach real documents or personal data, and do not publish exploit details in public issue threads before mitigation is prepared.
